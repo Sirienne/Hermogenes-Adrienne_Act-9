@@ -1,0 +1,84 @@
+Welcome to
+
+▄▀█ █▀▄ █▀█ █░█ █▀▄▀█   █▀▀ ▀█▀ █▀▄▀█   █▀ █ █▀▄▀█
+█▀█ █▄▀ █▄█ ▀▄▀ █░▀░█   █▄▄ ░█░ █░▀░█   ▄█ █ █░▀░█
+developed by xen0byt3
+==================================================================
+
+Set Hostname: Adrienne Grace V Hermogenes
+
+Select Connection Type:
+1. Ethernet
+2. WLAN
+Enter choice (1 or 2): 2
+Set IP Address (Class A only): 18.0.0.4
+Subnet Mask: 255.0.0.0
+
+▄▀█ █▀▄ █▀█ █░█ █▀▄▀█   █▀▀ ▀█▀ █▀▄▀█   █▀ █ █▀▄▀█
+█▀█ █▄▀ █▄█ ▀▄▀ █░▀░█   █▄▄ ░█░ █░▀░█   ▄█ █ █░▀░█
+developed by xen0byt3
+==================================================================
+[Active Website]
+https://www.sinrevilo.moc
+https://www.xeno-byte.moc
+https://www.gi4nt-tcr.moc
+
+Welcome to the adoVM CTM Terminal Simulator. Type 'help' for commands.
+
+Adrienne Grace V Hermogenes@adoVM-$: help
+
+adoVM Linux Commands:
+ip a                              - Shows your IP address, interfaces
+ip route                          - Shows your gateway
+hostname -I                       - Shows your IP address quickly
+ping {target_IP or website}       - Checks if a host is reachable
+traceroute {target_IP or website} - Shows the path packets take (routers/hops)
+netstat -tulnp                    - Shows open ports and running services
+nslookup  {target_IP or website}  - Converts domain to IP address
+dig {target_IP or website}        - Advanced DNS lookup
+nmap {target_IP or website}       - Scan a target
+nmap -sV {target_IP or website}   - Detect services + versions
+nmap -A {target_IP or website}    - Aggressive scan (OS + services)
+arp-scan --localnet               - Finds devices in your network (like WiFi users)
+tcpdump -i {net_con}              - Capture live network traffic
+curl {website}                    - Fetch web data (used in APIs & testing)
+wget {file_name}                  - Download log files
+nc {ip_address} {port}            - Connect to a port
+whois {ip_address}                - Get domain info (owner, registrar)
+shutdown                          - Shutdown xen0byt3@adoVM
+
+Adrienne Grace V Hermogenes@adoVM-$: ip a
+WLAN -> 18.0.0.4
+Adrienne Grace V Hermogenes@adoVM-$: ip route
+{ip}.{address}.{hidden}.{by}.{xen0byt3}
+Adrienne Grace V Hermogenes@adoVM-$: hostname -I
+Adrienne Grace V Hermogenes 18.0.0.4
+Adrienne Grace V Hermogenes@adoVM-$: ping
+Usage: ping <target>
+Adrienne Grace V Hermogenes@adoVM-$: traceroute
+Usage: traceroute <target>
+Adrienne Grace V Hermogenes@adoVM-$: netstat -tulnp
+Ports: 80, 443, 22
+Adrienne Grace V Hermogenes@adoVM-$: nslookup
+Usage: nslookup <target>
+Adrienne Grace V Hermogenes@adoVM-$: dig
+Usage: dig <target>
+Adrienne Grace V Hermogenes@adoVM-$: nmap
+Host seems down or not found.
+Adrienne Grace V Hermogenes@adoVM-$: nmap -sV
+Host seems down or not found.
+Adrienne Grace V Hermogenes@adoVM-$: nmap -A
+Host seems down or not found.
+Adrienne Grace V Hermogenes@adoVM-$: arp-scan --localnet
+You don't have admin privileges to invoke this command
+Adrienne Grace V Hermogenes@adoVM-$: tcpdump -i
+Usage: tcpdump -i <interface>
+Adrienne Grace V Hermogenes@adoVM-$: curl
+Usage: curl <website>
+Adrienne Grace V Hermogenes@adoVM-$: wget
+Invoke ls to see file listing
+Adrienne Grace V Hermogenes@adoVM-$: nc
+Usage: nc <ip> <port>
+Adrienne Grace V Hermogenes@adoVM-$: whois
+Usage: whois <ip>
+Adrienne Grace V Hermogenes@adoVM-$:
